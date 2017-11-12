@@ -1,14 +1,14 @@
-## October 2017 (version 0.2) ##
+## October 2017 (version 0.2)
 
 Welcome to the October release of TTS - Read-It!. There are a number of significant updates in this version that hope you will like, some of the key highlights include:
-* [## Read article in translation](#Read_article_in_translation)
-* ## [Keyboard shortcuts integration](#Keyboard_shortcuts_integration) ##
-* ## [Popup translation](#Popup_translation) ##
-* ## [Granular highlighting](#Granular_highlighting) ##
+* ## [Read article in translation](#Read_article_in_translation)
+* ## [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
+* ## [Popup translation](#Popup_translation)
+* ## [Granular highlighting](#Granular_highlighting)
 
 <a name="Read_article_in_translation"></a>
  
-## Read article in translation ##
+## Read article in translation
 1. Click the link below to open a foreign news site:  https://fr.yahoo.com/style/chaussettes-chewbacca-justin-trudeau-font-163000113.html 
 2. When the page is loaded, right click on the page, select "TTS 'Read-It!'" => "Read the article in 'English'..", then you will head the voice is reading the article in English   
 ![alt read in english](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_read_in_english.png)
@@ -17,7 +17,7 @@ Welcome to the October release of TTS - Read-It!. There are a number of signific
 
 <a name="Keyboard_shortcuts_integration"></a>
  
-## Keyboard shortcuts integration ##
+## Keyboard shortcuts integration
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:
 Ctrl+Shift+y: Read Article
 Ctrl+Shift+H: Read Article in Translation
@@ -31,7 +31,7 @@ Click on "Keyboard shortcuts", then you can modify the shortcuts to those comman
 
 <a name="Popup_translation"></a>
  
-## Read translation quick and easy ##
+## Read translation quick and easy
 For easier access to translation, now you can use the mouse to select the text on the web page, the Read-It! can displaytranslation popup window automatcially, you can also choose to combine with following control keys on the settings page        
 * None: Display translation when text is selected
 * Ctrl: Display translation when text is selected and combined with Ctrl key
@@ -41,6 +41,6 @@ For easier access to translation, now you can use the mouse to select the text o
 
 <a name="Granular_highlighting"></a>
  
-## Granular highlighing on each sentense ##
+## Granular highlighing on each sentense
 Optimized the highlighting logic, now Read-It! can highlight each individule sentense in the paragraph instead of the whole paragraph during reading, So you can follow Read-It's reading much easier.  
 ![alt highlight sentense](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_highlight_sentense.png)
