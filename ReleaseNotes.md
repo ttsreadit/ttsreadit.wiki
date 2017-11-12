@@ -1,7 +1,7 @@
 ## October 2017 (version 0.2) ##
 
 Welcome to the October release of TTS - Read-It!. There are a number of significant updates in this version that hope you will like, some of the key highlights include:
-* ## [Read article in translation](#Read_article_in_translation) ##
+* [Read article in translation](#Read_article_in_translation)
 * ## [Keyboard shortcuts integration](#Keyboard_shortcuts_integration) ##
 * ## [Popup translation](#Popup_translation) ##
 * ## [Granular highlighting](#Granular_highlighting) ##
