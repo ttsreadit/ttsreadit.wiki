@@ -6,16 +6,14 @@ Welcome to the October release of TTS - Read-It!. There are a number of signific
 * ## [Popup translation](#Popup_translation)
 * ## [Granular highlighting](#Granular_highlighting)
 
-<a name="Read_article_in_translation"></a>
-## Read article in translation
+## <a name="Read_article_in_translation">Read article in translation</a>
 1. Click the link below to open a foreign news site:  https://fr.yahoo.com/style/chaussettes-chewbacca-justin-trudeau-font-163000113.html 
 2. When the page is loaded, right click on the page, select "TTS 'Read-It!'" => "Read the article in 'English'..", then you will head the voice is reading the article in English   
 ![alt read in english](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_read_in_english.png)
 3. If you prefer the other language for 'Read-It!' to translate, you can open 'Settings' tab and change the translation language that you like   
 ![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_change_translation_language.png)
 
-<a name="Keyboard_shortcuts_integration"></a>
-## Keyboard shortcuts integration
+<a name="Keyboard_shortcuts_integration">## Keyboard shortcuts integration</a>
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:
 Ctrl+Shift+y: Read Article
 Ctrl+Shift+H: Read Article in Translation
