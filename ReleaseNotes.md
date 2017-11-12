@@ -13,7 +13,7 @@ Welcome to the October release of TTS - Read-It!. There are a number of signific
 3. If you prefer the other language for 'Read-It!' to translate, you can open 'Settings' tab and change the translation language that you like   
 ![alt change translation language](https://github.com/ttsreadit/ttsreadit/blob/master/images/news_change_translation_language.png)
 
-<a name="Keyboard_shortcuts_integration">## Keyboard shortcuts integration</a>
+## <a name="Keyboard_shortcuts_integration">Keyboard shortcuts integration</a>
 For easier access to Read-It!, now you can use the keyboard shortcuts to read article, there are 3 shortcuts, by default:
 Ctrl+Shift+y: Read Article
 Ctrl+Shift+H: Read Article in Translation
@@ -25,8 +25,7 @@ Scroll the the bottom of the "Extensions" page, locate the "Keyboard shortcuts" 
 Click on "Keyboard shortcuts", then you can modify the shortcuts to those commands  
 ![alt keyboard shortcuts](https://github.com/ttsreadit/ttsreadit/blob/master/images/news.keyboard.shortcuts.png)
 
-<a name="Popup_translation"></a>
-## Read translation quick and easy
+## <a name="Popup_translation">Read translation quick and easy</a>
 For easier access to translation, now you can use the mouse to select the text on the web page, the Read-It! can displaytranslation popup window automatcially, you can also choose to combine with following control keys on the settings page        
 * None: Display translation when text is selected
 * Ctrl: Display translation when text is selected and combined with Ctrl key
