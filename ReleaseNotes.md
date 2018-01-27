@@ -1,3 +1,16 @@
+## January 2018 (version 0.3)
+Welcome to the January release of 'TTS Reader', Here are a couple major updates in this version
+* ### [Read articles without template](#Read_articles_without_template)
+* ### [Resume reading from the last position](#Resume_reading_from_the_last_position)
+
+### <a name="Read_articles_without_template">Read articles without template</a>
+For the websites that we haven't got chance to create templates for them, now 'TTS Reader' can try to read the article with the best effort, it won't be perfect to identify the content of the article, but nice to have until we create site template.
+On the setting tab, we provide a option for you to turn on/off "Read article without site template", in any case, you can request for site template update if the result is not good enough.
+
+### <a name="Resume_reading_from_the_last_position">Resume reading from the last position</a>
+When you are browsing the websites, if you can stop reading at anytime, as long as you keep the article window open, you can come back later to resume reading from the last position.
+If you want start over, you just need to reload the page
+
 ## October 2017 (version 0.2)
 
 Welcome to the October release of TTS - Read-It!. There are a number of significant updates in this version that hope you will like, some of the key highlights include:
