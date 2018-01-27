@@ -4,7 +4,7 @@ Welcome to the January release of 'TTS Reader', here are a couple major updates 
 * ### [Resume reading from the last position](#Resume_reading_from_the_last_position)
 
 ### <a name="Read_articles_without_template">Read articles without template</a>
-It's impractical to create template for every website, when you want to read an article on the websites with template is not created yet, in previous version, you have to submit template request, after we create the template for that site then 'TTS Reader' can use it for that site. 
+It's impractical to create template for every website, when you want to read an article on the websites with template is not created yet, in previous version, you have to submit template request, after we create the template for that site then 'TTS Reader' can use it for that site. <br/>
 But with release of this version, 'TTS Reader' can read an article even without templates, it works for most cases, but not perfect, it serves as a temporary solution while we are working on right template for the site.
 For the personal preference, you can choose to use this feature or not, on the settings tab, you can turn on/off the option: "Read article without site template".
 
