@@ -1,5 +1,5 @@
 ## January 2018 (version 0.3)
-Welcome to the January release of 'TTS Reader', here are a couple major updates in this version:
+Welcome to the January release of 'TTS Reader', here are a couple major updates in this release:
 * ### [Read articles without template](#Read_articles_without_template)
 * ### [Resume reading from the last position](#Resume_reading_from_the_last_position)
 
