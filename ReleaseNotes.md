@@ -4,13 +4,15 @@ Welcome to the January release of 'TTS Reader', here are a couple major updates 
 * ### [Resume reading from the last position](#Resume_reading_from_the_last_position)
 
 ### <a name="Read_articles_without_template">Read articles without template</a>
-It's impractical to create template for every website, when you want to read some articles on a website without template, in previous version, you can submit template request, we will create website template for you as soon as possible. 
-But with v0.3 release, 'TTS Reader' can read an article even without templates, it won't be perfect on every article, it's trying to identify right content of article in best effort bases; at the meantime, we will create right template for the sites in timely manner.
-For the personal preference, you can choose to use this feature or not by going to setting tab, you can turn on/off the option: "Read article without site template".
+It's impractical to create template for every website, when you want to read an article on the websites with template is not created yet, in previous version, you have to submit template request, after we create the template for that site then 'TTS Reader' can use it for that site. 
+But with release of this version, 'TTS Reader' can read an article even without templates, it works for most cases, but not perfect, it serves as a temporary solution while we are working on right template for the site.
+For the personal preference, you can choose to use this feature or not, on the settings tab, you can turn on/off the option: "Read article without site template".
 
 ### <a name="Resume_reading_from_the_last_position">Resume reading from the last position</a>
-When you are browsing the websites, if you can stop reading at anytime, as long as you keep the article window open, you can come back later to resume reading from the last position.
-If you want start over, you just need to reload the page
+When 'TTS Reader' is reading an article, you can stop reading at any time, as long as you don't close the article window, you can come back later at any time to resume reading from the last position, the last position is highlighted on the page.
+If you want to start over, you just need to reload the page to read from the beginning.
+
+
 
 ## October 2017 (version 0.2)
 
