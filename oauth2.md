@@ -2,7 +2,7 @@
 In order for the extension to verify your license, you need to grant Google OAuth2 to the extension the following are the steps to grant OAuth2 to the extension
 ##  Sign in to Chrome
 1. When you try to read the page, the extension will show this dialog if you haven't sign in to Chrome yet
-![signin prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome_prompt.png)
+<kbd>![signin prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome_prompt.png)</kbd>
 1. Select "OK" to continue
 1. Enter your Google account on the dialog then click "Next"
 ![signin account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome.png)
