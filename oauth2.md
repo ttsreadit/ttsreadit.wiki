@@ -28,6 +28,8 @@ In order for the extension to verify your license, you need to grant Google OAut
 
 3. Click on "Allow" to grant OAuth2 to the extension
 
+<kbd>![oauth2 account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oauth2_allow.png)</kbd>
+
 After these steps, the extension has enough permission to verify your license, if you have valid license for the extension or still in trial period, then you will have full access to the extension; if you don't have valid license and the trail period is over you will be prompted a dialog to open the Chrome extension subscription page.
 
 
