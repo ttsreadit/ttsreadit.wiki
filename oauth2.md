@@ -31,8 +31,8 @@ In order for the extension to verify your license, you need to grant Google OAut
 <kbd>![oauth2 account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oauth2_allow.png)</kbd>
 
 After these steps, the extension has enough permission to verify your license
-1. If you have valid license for the extension or still in trial period, then you will have full access to the extension.
-2. if you don't have valid license and the trail period is over, then you will be prompted a dialog for subscription, click on "OK" to open the extension subscription page
+1. If you have valid license for the extension or still in trial period, then you will have full access to features of the extension.
+2. if you don't have valid license and the trail period is over, then you will be prompted with a license expired dialog, click on "OK" to open the extension subscription page.
 
 
 
