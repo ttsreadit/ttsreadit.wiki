@@ -1,0 +1,23 @@
+# how to grant OAuth2 to an extension
+In order for the extension to verify your license, you need to grant Google OAuth2 to the extension the following are the steps to grant OAuth2 to the extension
+##  Sign in to Chrome
+1. When you try to read the page, the extension will show this dialog if you haven't sign in to Chrome yet
+![signin prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome_prompt.png)
+1. Select "OK" to continue
+1. Enter your Google account on the dialog then click "Next"
+![signin account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome.png)
+1. Enter your password on the dialog then click "Next"
+![signin password](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome_password.png)
+1. Now you've signed in to Chrome
+![signin done](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_sign_in_to_chrome_done.png)
+## Grant OAuth2 to extension
+1. After you sign to Chrome, the extension will prompt to grant OAuth2 to the extension, click "OK" to continue
+![oauth2 prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oautho2_prompt.png)
+1. Select which Google account you want to grant OAuth2
+![oauth2 account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oautho2_account.png)
+1. Click on "Allow" to grant OAuth2 to the extension
+
+After these steps, the extension has enough permission to verify your license, if you have valid license for the extension or still in trial period, then you will have full access to the extension; if you don't have valid license and the trail period is over you will be prompted a dialog to open the Chrome extension subscription page.
+
+
+
