@@ -20,11 +20,11 @@ In order for the extension to verify your license, you need to grant Google OAut
 ### Grant OAuth2 to extension
 1. After you sign to Chrome, the extension will prompt to grant OAuth2 to the extension, click "OK" to continue
 
-<kbd>![oauth2 prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oautho2_prompt.png)</kbd>
+<kbd>![oauth2 prompt](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oauth2_prompt.png)</kbd>
 
 2. Select which Google account you want to grant OAuth2
 
-<kbd>![oauth2 account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oautho2_account.png)</kbd>
+<kbd>![oauth2 account](https://github.com/ttsreadit/ttsreadit/blob/master/images/wiki_oauth2_account.png)</kbd>
 
 3. Click on "Allow" to grant OAuth2 to the extension
 
